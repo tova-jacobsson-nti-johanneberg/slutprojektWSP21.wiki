@@ -5,3 +5,7 @@ slim filer påbörjades
 försökt jättelänge med att länka css
 skapat nav och header.
 
+# 5 mars
+klurar på databaser och admin inlogg. 
+Lade till en tabell för personuppgifter. 
+
