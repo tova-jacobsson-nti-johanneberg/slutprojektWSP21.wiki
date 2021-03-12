@@ -9,3 +9,5 @@ skapat nav och header.
 klurar på databaser och admin inlogg. 
 Lade till en tabell för personuppgifter. 
 
+# 12 mars
+gör så att admin har eget inlogg och kopplas till separat sida efter inloggning. 
